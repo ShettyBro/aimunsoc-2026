@@ -23,6 +23,7 @@ export const CONFERENCE_EDITION = 'III Edition';
 // ── Prize Money (AiCon 2026) ──────────────────────────────────────────────────
 export const PRIZES = [
   { award: 'Best Delegation',          amount: 15000 },
+  { award: 'Best School Delegation',   amount: 15000 },
   { award: 'Best Delegate',            amount: 10000 },
   { award: 'High Commendation',        amount: 7000  },
   { award: 'Commendable Delegate',     amount: 5000  },

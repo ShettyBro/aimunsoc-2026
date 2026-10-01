@@ -136,7 +136,7 @@ const About: React.FC = () => {
         <SectionDivider label="Prize Pool" />
 
         {/* Prize Money */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-16">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
           {PRIZES.map((p, i) => (
             <motion.div key={p.award} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.4, delay: i * 0.08 }} className="glass-card p-5 flex items-center gap-4">
               <div className="bg-gold/10 w-10 h-10 rounded-lg flex items-center justify-center shrink-0">
@@ -149,6 +149,11 @@ const About: React.FC = () => {
             </motion.div>
           ))}
         </div>
+
+        <p className="text-muted text-xs text-center max-w-3xl mx-auto mb-16 leading-relaxed">
+          <span className="text-white/80 font-semibold">Terms &amp; Conditions: </span>
+          Prize money is subject to change under certain conditions as deemed by the institution. The event organizers and host institution reserve the right to modify, restructure, or reduce the total prize pool and its distribution prior to, during or post the event under circumstances deemed necessary and valid by the institutional executive committee (including, but not limited to, minimum registration thresholds or sponsor cancellations).
+        </p>
 
         <SectionDivider label="Schedule" />
 
