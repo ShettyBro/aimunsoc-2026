@@ -1,6 +1,20 @@
 # AiCon 2026 — Official Conference Portal & Admin Dashboard
 
-Welcome to the official repository of **AiCon'26**, the flagship Model United Nations (MUN) conference organized by the **Acharya Institutes' Model United Nations Society (AIMUNSOC)**. This project is a full-stack web application that serves as the public landing page for the conference, facilitates participant registrations (both individual and delegation), and provides a fully featured, secure Admin Dashboard for managing delegates, payments, and communication messages.
+Welcome to the official repository of **AiCon'26**, the flagship Model United Nations (MUN) conference organized by the **Acharya Institutes' Model United Nations Society (AIMUNSOC)**. This full-stack web application serves as the public conference landing page, handles individual and delegation registrations, and provides a JWT-secured Admin Dashboard for managing delegates, payments, and messages.
+
+**Live Site:** https://aicon26.vercel.app/  
+**Production Metrics:** 32 registrations (21 individual, 11 delegations) · ₹3.2 lakh collected
+
+---
+
+## Screenshots
+
+| | |
+|---|---|
+| ![AiCon 2026 Screenshot 1](docs/screenshots/1.png) | ![AiCon 2026 Screenshot 2](docs/screenshots/2.png) |
+| ![AiCon 2026 Screenshot 3](docs/screenshots/3.png) | ![AiCon 2026 Screenshot 4](docs/screenshots/4.png) |
+
+![AiCon 2026 Screenshot 5](docs/screenshots/5.png)
 
 ---
 
@@ -246,3 +260,9 @@ To seed the initial admin account, run the dev server and make a `POST` request 
 npm run dev
 ```
 The client will be running at `http://localhost:5173` and automatically proxies requests starting with `/api` to the serverless functions.
+
+---
+
+## License
+
+All Rights Reserved. See [LICENSE](./LICENSE).
