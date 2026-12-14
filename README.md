@@ -265,4 +265,5 @@ The client will be running at `http://localhost:5173` and automatically proxies 
 
 ## License
 
-All Rights Reserved. See [LICENSE](./LICENSE).
+Copyright (c) 2026 Sudeep J Shivashettar. **All Rights Reserved.**  
+This repository is proprietary and not open source. No permission is granted to copy, modify, distribute, or use any part of this code without explicit written authorization.
